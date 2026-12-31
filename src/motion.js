@@ -1,0 +1,8 @@
+import gsap from 'gsap';
+import { ScrollTrigger } from 'gsap/ScrollTrigger';
+import { useGSAP } from '@gsap/react';
+
+gsap.registerPlugin(ScrollTrigger, useGSAP);
+
+export const calm = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
+export { gsap, ScrollTrigger, useGSAP };
